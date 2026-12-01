@@ -1,0 +1,15 @@
+
+# Virtualno Python okruzenje
+.venv/
+venv/
+
+# Privremene Python datoteke
+__pycache__/
+*.pyc
+
+# Postavke editora
+.vscode/
+
+# Privremene sistemske datoteke
+.DS_Store
+Thumbs.db
