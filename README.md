@@ -1,3 +1,3 @@
-# top-k-nodes-katz-centrality
-Implementation of a Top-K node identification algorithm using Katz centrality and local/global average centrality filtering. 
-Project at PMF.
+# Određivanje top-k čvorova u grafu pomoću Katzove Centralnosti
+Projekt iz kolegija Matematičke i tenzorske metode u analizi podataka.
+
